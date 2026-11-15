@@ -11,7 +11,7 @@ def home():
     return jsonify({
         "message": "Calculator Application is running!",
         "status": "Success",
-        "version": "1.0"
+        "version": "2.0"
     })
 
 
